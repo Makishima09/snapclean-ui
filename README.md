@@ -46,7 +46,7 @@ La idea es ofrecer una herramienta directa, limpia y lista para usar, sin config
 - 💾 **Descarga directa** del resultado  
 
 ### Captura de la UI:
-![UI Streamlit](figures/UI-web.png) <!-- reemplaza con tu captura -->
+![UI Streamlit](figures/ui-web3.jpg) <!-- reemplaza con tu captura -->
 
 ---
 
