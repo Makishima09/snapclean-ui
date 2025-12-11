@@ -1,0 +1,33 @@
+# Requirements para Transparent Background + Streamlit
+
+# Framework Web
+streamlit>=1.28.0
+
+# Deep Learning
+torch>=1.7.1
+torchvision>=0.8.2
+
+# Computer Vision
+opencv-python>=4.6.0.66,<4.8.0.0
+kornia>=0.5.4
+pymatting>=1.1.13
+
+# Procesamiento de Imágenes
+# IMPORTANTE: albumentations se instala con numpy 2.x, pero luego forzamos numpy 1.26.4
+albumentations>=1.3.0,<2.0.0
+timm>=0.9.0
+
+# Utilidades
+tqdm>=4.64.1
+gdown>=4.5.4
+wget>=3.2
+easydict>=1.10
+pyyaml>=6.0
+
+# NumPy - DEBE instalarse al final con --force-reinstall --no-deps
+# Comando: pip install "numpy==1.26.4" --force-reinstall --no-deps
+numpy==1.26.4
+
+# Paquete Principal
+transparent-background>=1.3.4
+

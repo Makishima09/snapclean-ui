@@ -62,7 +62,11 @@ class ImagePyramid:
 
 class Transition:
     def __init__(self, k=3):
-        self.kernel = torch.tensor(cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k))).float()
+        # Evita fallo "Could not infer dtype of numpy.uint8" con NumPy≥2
+        self.kernel = torch.tensor(
+            cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k)),
+            dtype=torch.float32,
+        )
         
     def to(self, device):
         self.kernel = self.kernel.to(device)

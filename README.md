@@ -23,6 +23,54 @@ Image | Video | Webcam
 :-:|:-:|:-:
 <img src=https://raw.githubusercontent.com/plemeri/transparent-background/main/figures/demo_aeroplane.gif height=200px> | <img src=https://raw.githubusercontent.com/plemeri/transparent-background/main/figures/demo_b5.gif height=200px> | <img src=https://raw.githubusercontent.com/plemeri/transparent-background/main/figures/demo_webcam.gif height=200px>
 
+## 🚀 UI mejorada (fork)
+
+He construido una interfaz web moderna con Streamlit para trabajar de forma sencilla y visual con los modelos de eliminación de fondo.
+La idea es ofrecer una herramienta directa, limpia y lista para usar, sin configuraciones complicadas.
+
+
+
+## ✨ Características principales
+
+- 🎨 **Tema oscuro** y diseño minimalista  
+- 📂 **Drag & drop** para subir imágenes rápidamente  
+- ⚙️ **Panel de ajustes en tiempo real**:
+  - modo  
+  - tipo de salida  
+  - dispositivo  
+  - umbral  
+  - resize  
+  - JIT  
+  - invertir máscara  
+- 📊 **Indicadores de estado** y tiempos de procesamiento  
+- 💾 **Descarga directa** del resultado  
+
+Captura de la UI:
+![UI Streamlit](figures/UI-web.png) <!-- reemplaza con tu captura -->
+
+---
+
+## 🧩 Propósito del proyecto
+
+Esta UI nace con la idea de hacer más accesible el modelo: una herramienta rápida, visual y adaptable.  
+Está abierta para que la utilices, la modifiques o la integres en tus propios flujos de trabajo.
+
+
+
+## 📌 Alcance y futuro
+
+Actualmente, la interfaz está enfocada exclusivamente en **procesamiento de imágenes estáticas**.
+
+- El soporte para **vídeo** es una posible mejora futura.  
+- Las funciones de **webcam/streaming** no están incluidas aquí.  
+- Para esas capacidades, puedes consultar el repositorio original del autor [plemeri](https://github.com/plemeri/transparent-background). ⭐
+
+### 🖼️ Mi Ejemplo Antes / Después
+
+Entrada | Salida procesada
+:-:|:-:
+![Entrada](figures/input-clean.jpg) | ![Salida](figures/output_rgbav2.png)
+
 ## ©️ Citation
 If you make use of this work, please cite our work.
 ```
@@ -201,6 +249,28 @@ $ transparent-background --source test.png --mode custom
 ```
 
 ## :pencil2: Usage
+
+### 🌐 Streamlit Web App (NEW)
+You can now use a modern web interface built with Streamlit! This provides an intuitive, browser-based interface for removing backgrounds from your images.
+
+```bash
+# Make sure you have activated your environment (if using virtual env)
+source env_gpu/Scripts/activate  # On Windows Git Bash
+# or
+env_gpu\Scripts\activate.bat  # On Windows CMD
+
+# Run the Streamlit app
+streamlit run app.py
+```
+
+The app will open in your browser at `http://localhost:8501` with features including:
+- 🎨 Drag & drop image upload
+- ⚙️ Real-time parameter adjustment
+- 📊 Visual processing status
+- 💾 Direct download of results
+- 🎯 Multiple output formats (RGBA, Green screen, White background, etc.)
+
+**Note:** See `GUIA_INSTALACION.md` for detailed setup instructions and troubleshooting.
 
 ### :+1: GUI
 You can use gui with following command after installation.

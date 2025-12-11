@@ -1,0 +1,43 @@
+# .streamlit/config.toml
+# Configuración de tema y servidor para Streamlit
+
+[theme]
+# Tema base: "light" o "dark"
+base = "dark"
+
+# Color primario (botones, sliders, etc.)
+primaryColor = "#667eea"
+
+# Color de fondo principal
+backgroundColor = "#0E1117"
+
+# Color de fondo secundario (sidebar, widgets)
+secondaryBackgroundColor = "#262730"
+
+# Color del texto
+textColor = "#FAFAFA"
+
+# Fuente
+font = "sans serif"
+
+[server]
+# Puerto del servidor
+port = 8501
+
+# Activar hot reload automático al guardar
+runOnSave = true
+
+# Deshabilitar mensaje de desarrollo
+headless = false
+
+[browser]
+# Auto abrir navegador
+gatherUsageStats = false
+
+[runner]
+# Ejecutar scripts sin confirmación
+magicEnabled = true
+
+# Compilar funciones automáticamente
+fastReruns = true
+
