@@ -45,8 +45,8 @@ La idea es ofrecer una herramienta directa, limpia y lista para usar, sin config
 - 📊 **Indicadores de estado** y tiempos de procesamiento  
 - 💾 **Descarga directa** del resultado  
 
-Captura de la UI:
-![UI Streamlit](figures/UI-web.png) <!-- reemplaza con tu captura -->
+### Captura de la UI:
+![UI Streamlit](./figures/UI-web.png) <!-- reemplaza con tu captura -->
 
 ---
 
